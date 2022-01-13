@@ -3,7 +3,6 @@
 
 A Warehouse owner is in need of a small and compact sorting machine as he needs to separate cereals which got mixed up due to the wear and tear of several bags,he believes that this work of separation can only be done by machine.
 
-
 ## Introduction
 
 1. Sorting is arranging items in systematical way or grouping similar items.
