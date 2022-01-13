@@ -30,3 +30,7 @@ with 100% accuracy.
 |6.|Is the optical sorting mechanism used?|Yes the optical sorter is used|✔️  |
 |7.|The machine should not be noisy|It is made sure that the machine is not noisy|✔️  |
 |8.|The machine should be User-Friendly|The machine is user friendly|✔️|
+
+### Refrences
+http://www.seasort.com/en/riso-grano-cereali.htm
+(a)https://rice-processing.com/cb6-cereal-color-sorting-machine.html
