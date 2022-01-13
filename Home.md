@@ -36,5 +36,8 @@ This product can be used in agricultural, grain, oil, chemical, pharmaceutical a
 High Efficiency
 
 Compared with manual sorting, a color sorter machine is labor-saving, time-saving, high efficiency with much lower processing cost, it can dramatically improve material accuracy to bring economic and social benefits for customers all over the world.
+ 
+Reference-
+https://skysorter.com/color-sorter-machine-working-principles-benefits/
 
-
+https://en.m.wikipedia.org/wiki/Colour_sorter
