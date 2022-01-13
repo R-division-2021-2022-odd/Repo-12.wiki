@@ -13,3 +13,4 @@ A Warehouse owner is in need of a small and compact sorting machine as he needs 
 1. Functions performed by these sorting machines can bealigning, packaging, distributing, transporting, collecting,**_defect removal_** etc
 
 ## Importance of Sorting Machine
+
