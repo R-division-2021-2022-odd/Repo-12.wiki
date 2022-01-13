@@ -1,7 +1,7 @@
 # Wheat,Rice and Cereal Sorting Machine
 ## Need Statement
 
-A Warehouse owner is in need of a small and compact sorting machine to separate foriegn seeds and bodies,sicks shriveled grains,small stones and unhealthy or spotted grains from the cereals.This is a laborious work and needs a lot of time,he  thinks machine can complete this task in very less time
+A Warehouse owner is in need of a small and compact sorting machine to separate ****foreign seeds and bodies,sicks shriveled grains,small stones and unhealthy or spotted grains**** from the cereals.This is a laborious work and needs a lot of time,he  thinks machine can complete this task in very less time
 with 100% accuracy.
 
 ## Introduction
