@@ -19,3 +19,14 @@ with 100% accuracy.
              
 ``(a)[Sample image of Sorting machine]``
 
+## Problem Definition 
+|Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
+|------|-----------------|-------|----------|-----------|--------|
+|1.|What are the Dimensions of the Machine?|The Dimensions of the Machine are 1680x1600x2020.||✔️||
+|2.|What is the weight of the machine?|The weight of machine is 600 KG||✔️| |
+|3.|Is their an alert after the procedure is completed|YES||| ✔️ |
+|4.|Their Should be a container that must store the rejected grains and the dirt|Yes a container is fixed to collect the waste|| ✔️ ||
+|5.|Will The machine at least sort 2 kg of grains in 1 minute|Yes it can sort 2 and half kg of grains in 1 mins|| ✔️ |  
+|6.|Is the optical sorting mechanism used?|Yes the optical sorter is used|✔️  |
+|7.|The machine should not be noisy|It is made sure that the machine is not noisy|✔️  |
+|8.|The machine should be User-Friendly|The machine is user friendly|✔️|
