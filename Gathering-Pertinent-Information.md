@@ -19,6 +19,8 @@ with 100% accuracy.
              
 ``(a)[Sample image of Sorting machine]``
 
+_   *YET TO BE ADDED : )*_
+
 ## Problem Definition 
 |Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |------|-----------------|-------|----------|-----------|--------|
@@ -32,5 +34,6 @@ with 100% accuracy.
 |8.|The machine should be User-Friendly|The machine is user friendly|✔️|
 
 ### Refrences
-http://www.seasort.com/en/riso-grano-cereali.htm
-(a)https://rice-processing.com/cb6-cereal-color-sorting-machine.html
+* http://www.seasort.com/en/riso-grano-cereali.htm 
+* (a)https://rice-processing.com/cb6-cereal-color-sorting-machine.html
+* https://www.techik-colorsorter.com/product/140.html
