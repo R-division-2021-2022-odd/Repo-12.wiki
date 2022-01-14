@@ -37,6 +37,7 @@ _   *YET TO BE ADDED : )*_
 |6.|Is the optical sorting mechanism used?|Yes the optical sorter is used|✔️  |
 |7.|The machine should not be noisy|It is made sure that the machine is not noisy|✔️  |
 |8.|The machine should be User-Friendly|The machine is user friendly|✔️|
+|9.|A software Should be developed that checks for the malfunctions in the machine|Yes A software for the same is developed|||√|
 
 ### Refrences
 * http://www.seasort.com/en/riso-grano-cereali.htm 
