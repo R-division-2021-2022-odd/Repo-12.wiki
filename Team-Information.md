@@ -1,6 +1,6 @@
 |Sl No.|Stuudent Name|Student USN|Roll No.|E-mail|Contact No.|
 |------|-------------|-----------|--------|------|-----------|
-|1.|Amruta|
-|2.|Anjum Khan|
-|3.|Aditya|
-|4.|Abhishek|
+|1.|Amruta|01FE21BEI052|
+|2.|Anjum Khan|01FE21BEC287|
+|3.|Aditya|01FE21BEC306|
+|4.|Abhishek|01FE21BEC291|
