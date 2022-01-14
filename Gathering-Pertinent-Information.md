@@ -19,6 +19,11 @@ with 100% accuracy.
              
 ``(a)[Sample image of Sorting machine]``
 
+![](https://user-images.githubusercontent.com/97281935/149449794-4f477791-c121-4ca5-88a1-a4a5499e9924.JPG)
+        
+         ↑ 
+Sorted Foreign bodies
+
 _   *YET TO BE ADDED : )*_
 
 ## Problem Definition 
