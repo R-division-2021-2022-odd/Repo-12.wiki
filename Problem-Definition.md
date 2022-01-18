@@ -80,3 +80,10 @@ Design a machine which is semi-automatic and portable,which can at least sort 12
 |3|A software is developed which identifies the mal-functions in  the machine|
 |4|Machine should alert if their is any overloading or obstruction in  the process|
 |5|Machine should maintain a constant speed|
+
+
+## Problem Definition 1.3:
+
+Design a automatic machine which can be easily portable,accessible and user friendly. It should sort marbles of different sizes. It should be hygienic .
+Machines should be recursive and adaptable at room temperature.
+
