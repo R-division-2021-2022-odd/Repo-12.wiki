@@ -86,6 +86,3 @@ Design a machine which is semi-automatic and portable,which can at least sort 12
 
  Design a machine which is semi-automatic,portable and user-friendly.It should be around 6 kg in weight and should be compact enough so that it can be stored/installed even in small spaces.It should be advanced with latest technology such that it can automatically detect any mal-functions,alert the operator if their is any overloading or obstruction in the process it should even alert after the completion and even in the beginning of the process.It should be capable of atleast separating 12 different colored marbles in 1 mins.
 
-### Morophological Chart
-
-![WhatsApp Image 2022-01-18 at 4 19 12 PM](https://user-images.githubusercontent.com/97281935/149923463-1c66f204-76fe-40ca-a0a3-c5a444ab1309.jpeg)
