@@ -1,7 +1,8 @@
-SIZE SORTER MACHINE
+# 6. SIZE SORTER MACHINE
 
-https://images.app.goo.gl/NUQi3hTUK5DxBR439
-The size sorting machine consists of a hopper and a table where the processed cashew pass through a vision sensor which segregates each type of processed cashew into ifferent grades depending on their sizes. This machine is essentially beneficial to segregate the processed cashews as per their sizes.
+![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.hnunmachinery.com%2FFruits-and-Vegetable-Sorting-Machine%2FFruits-and-Vegetable-Size-Sorting-Machine.html&psig=AOvVaw0W8VKB5BxZLTJXYFo3cGKF&ust=1642592307444000&source=images&cd=vfe&ved=2ahUKEwjKs56pm7v1AhWbQGwGHapIC9sQjRx6BAgAEAk)
+
+The size sorting machine consists of a hopper and a table where the processed cashew pass through a vision sensor which segregates each type of processed cashew into different grades depending on their sizes. This machine is essentially beneficial to segregate the processed cashews as per their sizes.
 
 For size sorting, various types of screens and sieves, with fixed or variable apertures, can be used. The screens may be stationary, rotating or vibrating. Shape sorting can be accomplished manually or mechanically with, for example, a belt-or roller-sorter.
 
