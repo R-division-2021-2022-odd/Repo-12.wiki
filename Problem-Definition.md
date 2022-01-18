@@ -8,10 +8,17 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |------|-----------------|-------|----------|-----------|--------|
 |1.|What are the Dimensions of the Machine?|The Dimensions of the Machine are .||✔️||
 |2.|What is the weight of the machine?|The weight of machine is less than 6 KG||✔️| |
-|3.|Is their an alert after the procedure is completed|YES||| ✔️ |
+|3.|Will The machine at separate 5 different marbles in 1 minute|Yes it can sort more than 5 different colored marbles in 1 mins|| ✔️ |  
 |4.|Their Should be a container that must store the sorted marbles|Yes a container is fixed to store the sorted marbles || ✔️ ||
-|5.|Will The machine at separate 5 different marbles in 1 minute|Yes it can sort more than 5 different colored marbles in 1 mins|| ✔️ |  
+|5.|Is the machine portable?|YES the machine is portable|✔️|  
 |6.|Is the  used?|Yes the sorter is used|✔️  |
-|7.|The machine should not be noisy|It is made sure that the machine is not noisy|✔️  |
+|7.|The machine should not be noisy|It is made sure that the machine is not noisy|✔️|
 |8.|The machine should be User-Friendly|The machine is user friendly|✔️|
-|9.|A software Should be developed that checks for the malfunctions in the machine|Yes A software for the same is developed|||√|
+|9.|Is the machine automatic or semi-automatic?|The machine is automatic|✔️|
+|10.|What are the other special features expected|The other special features are as follows
+|||a.Alert  before and after completion of process|||✔️|
+|||b.Identify damaged marbles|||✔️|
+|||c.A software for identifying malfunctions|||✔️|
+|||d.Alarm for overloading and |||✔️|
+
+
