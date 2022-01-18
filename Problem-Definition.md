@@ -21,7 +21,7 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |||c.A software for identifying malfunctions|||✔️|
 |||d.Alarm for overloading and |||✔️|
 
-
+##  1.2 Basic Requirement and Survey
 
 |SI NO|      Requirement     |   Description    |
 |-----|-------------------|---------------------|
