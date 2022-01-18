@@ -52,3 +52,4 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 
 
 ##  PROBLEM DEFINATION:-
+Design a Machine which is Automatic, Portable, Durable. It should sort the Marble of Different Colours. It should be user freindly. Machine should be recursive & should be adaptable at Room Temperature
