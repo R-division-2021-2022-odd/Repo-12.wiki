@@ -84,6 +84,4 @@ Design a machine which is semi-automatic and portable,which can at least sort 12
 
 ## Problem Definition 1.3:
 
-Design a automatic machine which can be easily portable,accessible and user friendly. It should sort marbles of different sizes. It should be hygienic .
-Machines should be recursive and adaptable at room temperature.
-
+ Design a machine which is semi-automatic,portable and user-friendly.It should be around 6 kg in weight and should be compact enough so that it can be stored/installed even in small spaces.It should be advanced with latest technology such that it can automatically detect any mal-functions,alert the operator if their is any overloading or obstruction in the process it should even alert after the completion and even in the beginning of the process.It should be capable of atleast separating 12 different colored marbles in 1 mins.
