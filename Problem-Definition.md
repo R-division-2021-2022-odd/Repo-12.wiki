@@ -22,3 +22,20 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |||d.Alarm for overloading and |||✔️|
 
 
+
+|SI NO|      Requirement     |   Description    |
+|-----|-------------------|---------------------|
+|01|Prime Material Required|a. Ardunio Uno(Micro controller)|
+|  |                        | b.Colour Senor TCS 3200 (Detection of Colour)|    
+|  |                        |c.Servo Motor(Rotatory Atuator)|                       
+|  |                         |d.Jumper Wires(Connection)|
+|02|Cost|4000INR(Affordable And Durable )|
+|03|Skills Required|a.Mechanical Skills (Assembling The Materials)|
+|  |                |b.Coding Skills(Code for colours)|
+  
+
+
+|SI NO|      Survey    |   Results/Outcomes    |
+|-----|-------------------|---------------------|
+|01  |Estimated Successful Outcome Of Machine|8 Out of Every 10 Marbles(Identified by colours)|
+|02|Average No Of Colour Marble Sorted |Average 6-7 seconds for each marble Hence avg of 12 marble per minute|
