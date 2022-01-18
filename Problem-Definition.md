@@ -52,7 +52,7 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |05|Machine should be Adaptable at Room temperature|
 |06|Machine should be durable|
 
-## PROBLEM DEFINATION 1.1:-
+## Problem Definition 1.1:-
 Design a Machine which is Automatic, Portable, Durable. It should sort the Marble of Different Colors. It should be user friendly. Machine should be recursive & should be adaptable at Room Temperature.
 
 ###  1.4 Identify Constraints
@@ -65,7 +65,7 @@ Design a Machine which is Automatic, Portable, Durable. It should sort the Marbl
 |4|The cost of the machine should be within Rs.5000|
 |5|
 
-## Problem definition 1.2:
+## Problem Definition 1.2:
 
 Design a machine which is semi-automatic and portable,which can at least sort 12 different colored marbles in 1 mins.It should be user-friendly but the machine should not be more than 6 Kg and its dimensions must be limited to                ,It must be asthetic.
 
