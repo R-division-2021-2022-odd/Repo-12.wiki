@@ -8,7 +8,7 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |------|-----------------|-------|----------|-----------|--------|
 |1.|What are the Dimensions of the Machine?|The Dimensions of the Machine are .||✔️||
 |2.|What is the weight of the machine?|The weight of machine is less than 6 KG||✔️| |
-|3.|Will The machine at separate 5 different marbles in 1 minute|Yes it can sort more than 5 different colored marbles in 1 mins|| ✔️ |  
+|3.|Will The machine atleast separate 8 different marbles in 1 minute|Yes it can sort more than 12 different colored marbles in 1 mins|| ✔️ |  
 |4.|Their Should be a container that must store the sorted marbles|Yes a container is fixed to store the sorted marbles || ✔️ ||
 |5.|Is the machine portable?|YES the machine is portable|✔️|  
 |6.|Is the  used?|Yes the sorter is used|✔️  |
@@ -40,6 +40,8 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |01  |Estimated Successful Outcome Of Machine|8 Out of Every 10 Marbles(Identified by colours)|
 |02|Average No Of Colour Marble Sorted |Average 6-7 seconds for each marble Hence avg of 12 marble per minute|
 
+## 1.3 Identifying Client's Objective 
+
 
 |SI NO|      Objectives    |  
 |-----|-------------------|
@@ -50,6 +52,31 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |05|Machine should be Adaptable at Room temperature|
 |06|Machine should be durable|
 
+## PROBLEM DEFINATION 1.1:-
+Design a Machine which is Automatic, Portable, Durable. It should sort the Marble of Different Colors. It should be user friendly. Machine should be recursive & should be adaptable at Room Temperature.
 
-##  PROBLEM DEFINATION:-
-Design a Machine which is Automatic, Portable, Durable. It should sort the Marble of Different Colours. It should be user freindly. Machine should be recursive & should be adaptable at Room Temperature
+###  1.4 Identify Constraints
+        * Prepare a list of design constraints
+|Sl. No|Constraints|
+|------|-----------|
+|1|Machine Should be less than 6 KG|
+|2|The Size of the machine should be limited to    |
+|3|The machine should at least sort 12 different coloured marables in 1 mins|
+|4|The cost of the machine should be within Rs.5000|
+|5|
+
+## Problem definition 1.2:
+
+Design a machine which is semi-automatic and portable,which can at least sort 12 different colored marbles in 1 mins.It should be user-friendly but the machine should not be more than 6 Kg and its dimensions must be limited to                ,It must be asthetic.
+
+###  1.5 Establish Functions
+
+  *  Prepare a list of design functions
+
+|SL.No|Functions|
+|-----|---------|
+|1|The machine should identify damaged marbles|
+|2|The machine should Alert Before and after completion of the process|
+|3|A software is developed which identifies the mal-functions in  the machine|
+|4|Machine should alert if their is any overloading or obstruction in  the process|
+|5|Machine should maintain a constant speed|
