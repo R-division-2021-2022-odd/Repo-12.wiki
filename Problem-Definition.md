@@ -39,3 +39,16 @@ Sl No.|Questions As Such|Answers|Objectives|Constraints|Functions|
 |-----|-------------------|---------------------|
 |01  |Estimated Successful Outcome Of Machine|8 Out of Every 10 Marbles(Identified by colours)|
 |02|Average No Of Colour Marble Sorted |Average 6-7 seconds for each marble Hence avg of 12 marble per minute|
+
+
+|SI NO|      Objectives    |  
+|-----|-------------------|
+|01|Machine should be semi-automatic|
+|02|Machine should be portable|
+|03|Machine should be User friendly|
+|04|Machine Should be Recursive|
+|05|Machine should be Adaptable at Room temperature|
+|06|Machine should be durable|
+
+
+##  PROBLEM DEFINATION:-
