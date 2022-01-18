@@ -7,4 +7,4 @@ Morphological Chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|Marbles Movement|
+|Marbles Movement|![1](https://user-images.githubusercontent.com/97281935/149968529-585b1eac-2adf-4cec-b4be-f13545048797.jpeg)Linear Track|
