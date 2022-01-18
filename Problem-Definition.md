@@ -75,10 +75,10 @@ Design a machine which is semi-automatic and portable,which can at least sort 12
 
 |SL.No|Functions|
 |-----|---------|
-|1|The machine should identify damaged marbles|
-|2|The machine should Alert Before and after completion of the process|
+|1|Identify damaged marbles|
+|2|Alert Before and after completion of the process|
 |3|A software is developed which identifies the mal-functions in  the machine|
-|4|Machine should alert if their is any overloading or obstruction in  the process|
+|4|Alert if their is any overloading or obstruction in  the process|
 |5|Machine should maintain a constant speed|
 
 
