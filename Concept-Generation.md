@@ -8,6 +8,12 @@
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
 |Marbles Movement|![1](https://user-images.githubusercontent.com/97281935/149968529-585b1eac-2adf-4cec-b4be-f13545048797.jpeg)Linear Track|![2](https://user-images.githubusercontent.com/97281935/149969086-361df721-e683-47d1-91b0-8ae164acdb76.jpeg)Linear vibratory Feeder|![3](https://user-images.githubusercontent.com/97281935/149969476-d630114c-62fe-4def-ad70-0b52ef5ebad6.jpeg)Hollow pipes| |
-|Color Sensors|![se1_ccexpress](https://user-images.githubusercontent.com/97281935/150092770-fb6d0f8d-3677-4cb0-8522-a36a82b3af78.jpeg)
+|Color Sensors|![se1_ccexpress](https://user-images.githubusercontent.com/97281935/150092770-fb6d0f8d-3677-4cb0-8522-a36a82b3af78.jpeg)|![se 2_ccexpress](https://user-images.githubusercontent.com/97281935/150092783-24445e75-cb94-417c-8946-ae4f3a6755f2.jpeg)|![se_ccexpress](https://user-images.githubusercontent.com/97281935/150093570-78af14ce-1655-4d6b-bae4-3929c19ec73d.jpeg)|![se](https://user-images.githubusercontent.com/97281935/150094022-e62987fe-c6a3-43ab-aa83-e4b6538f6210.JPG)|
+|Alarm/Alert Components|![WhatsApp Image 2022-01-19 at 11 22 41 AM_ccexpress](https://user-images.githubusercontent.com/97281935/150094572-a84c18a7-01b0-450b-b23c-9b0c7a38a350.jpeg)Light Indicators|![WhatsApp Image 2022-01-19 at 11 18 16 AM_ccexpress](https://user-images.githubusercontent.com/97281935/150094708-18b68936-ae53-47d7-b617-1cbbf338c8c4.jpeg) LCD Display|![download (1)_ccexpress](https://user-images.githubusercontent.com/97281935/150095423-8fef4751-56ac-4119-a700-5e3bc90c7270.jpeg) LED Buzzer|![F1176049-02_ccexpress](https://user-images.githubusercontent.com/97281935/150095995-9a6a5679-b31d-4892-8ee0-78db6392cd74.jpeg) Mini Speaker
+
+
+
+
+
 
 
