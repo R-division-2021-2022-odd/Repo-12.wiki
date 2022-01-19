@@ -13,6 +13,16 @@
 |Circuit Controlers|![WhatsApp Image 2022-01-19 at 11 28 47 AM_ccexpress](https://user-images.githubusercontent.com/97281935/150098375-f3fde8d4-6ae8-41b1-b0aa-ef4bc77412f9.jpeg)Remote Controller|![images_ccexpress](https://user-images.githubusercontent.com/97281935/150098445-d1a51149-e86e-4d35-8563-e585ee8298e0.jpeg)  Clap sensor - 1.  One Clap-Process Begins 2.Two Claps-Process stops|![yj_ccexpress](https://user-images.githubusercontent.com/97281935/150099968-de4f658b-5415-4903-9b35-d14f0f8ad614.jpeg) Time Delay Controler|![images (1)_ccexpress](https://user-images.githubusercontent.com/97281935/150100110-e95c5151-11e2-4801-a650-33362c3f19c7.jpeg)On/off Mini Switch|
 
 
+## Design Function 1.1:
+
+![WhatsApp Image 2022-01-19 at 7 24 00 PM](https://user-images.githubusercontent.com/97281935/150146541-43ec4cf7-54d5-47a7-aabe-fe39594bdae2.jpeg)
+
+
+
+
+
+
+
 
 
 
