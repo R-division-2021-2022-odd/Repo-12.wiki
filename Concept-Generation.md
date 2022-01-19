@@ -18,6 +18,23 @@
 ![WhatsApp Image 2022-01-19 at 7 24 00 PM](https://user-images.githubusercontent.com/97281935/150146541-43ec4cf7-54d5-47a7-aabe-fe39594bdae2.jpeg)
 
 
+Design Function 1.2:
+
+![iiiiij](https://user-images.githubusercontent.com/97281935/150153184-d9a83918-eb29-48f6-979c-3ecf6c6a5099.JPG)
+
+
+Design Function 1.3:
+
+![fip](https://user-images.githubusercontent.com/97281935/150153432-b639f2bf-3b13-4a83-ad7f-1efe359a3b9c.JPG)
+
+
+Design Fnction 1.4:
+
+![3r67](https://user-images.githubusercontent.com/97281935/150153576-48784082-d633-4760-b2b2-0fa1c49c883b.JPG)
+
+
+
+
 
 
 
