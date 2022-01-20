@@ -15,7 +15,8 @@
 
 ## Design Function 1.1:
 
-![WhatsApp Image 2022-01-19 at 7 24 00 PM](https://user-images.githubusercontent.com/97281935/150146541-43ec4cf7-54d5-47a7-aabe-fe39594bdae2.jpeg)
+![WhatsApp Image 2022-01-20 at 1 48 25 PM](https://user-images.githubusercontent.com/97281935/150301178-ad7c4000-756e-4352-b0c6-b76a7ed07849.jpeg)
+
 
 
 Design Function 1.2:
