@@ -1,4 +1,6 @@
-##  4.1 ESTABLISHING FUNCTIONS
+##  4 Concept selection and product architecture
+
+### 4.1 Assign weights to the objectives
    
 
 |SI NO| OBJECTIVES  |  WEIGHTS  |
@@ -11,3 +13,6 @@
 | 06 | Machine Should Be User-Friendly |     |
 | 07 | Machine Should Be maintenance|
 | 08 | Machine Should be Child safe |
+
+
+##  
