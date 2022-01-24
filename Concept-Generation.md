@@ -39,8 +39,8 @@ Design Fnction 1.4:
 ## Table with assigned Weights
 
 
+![jl](https://user-images.githubusercontent.com/97281935/150763994-21fe6147-11d1-48ba-9e51-0b267f9944b9.png)
 
-![table](https://user-images.githubusercontent.com/97281935/150685118-128f3cd7-9778-40bb-9fa7-7800059df626.jpeg)
 
 
 
