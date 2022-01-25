@@ -88,6 +88,7 @@ Design Fnction 1.4:
 ## Function Tree
 
 
+![Screenshot (17)](https://user-images.githubusercontent.com/97281935/150967000-b7b3db83-9f12-429c-9c3d-732a3cf19440.png)
 
 
 
