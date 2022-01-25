@@ -71,7 +71,14 @@ Design Fnction 1.4:
 |||USER FRIENDLY|9|MACHINE CAN BE USED BY ANYONE WITH JUST A SINGLE CLICK|
 ||| MAINTENANCE |6|MACHINE CONSISTS OF DETACHABLE BATTERY WHICH CAN BE CHANGED WHEN NEEDED|
 |||CHILD SAFETY|4|MACHINE CONSISTS OF BATTERY AND SEVERAL ELETRICAL CONNECTIONS WHICH SHOULD BE HANDLED VERY CAREFULLY |
-
+|04|MARBLE SORTING|PORTABLE|DATUM| ------------------------------|
+|||SEMI AUTOMATIC |DATUM| ------------------------------------|
+|||DURABLE|DATUM|-------------------------------------------|
+|||NOISY|DATUM|---------------------------------------------|
+|||ASTHETICALLY DESIGNED|DATUM|----------------------------------|
+|||USER FRIENDLY|DATUM|--------------------------------------|
+||| MAINTENANCE |DATUM|--------------------------------------|
+|||CHILD SAFETY|DATUM|--------------------------------------- |
 
 
 
