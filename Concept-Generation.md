@@ -36,7 +36,7 @@ Design Fnction 1.4:
 
 
 
-## Table with assigned Weights
+## PUGH CHART
 
 
 ![jl](https://user-images.githubusercontent.com/97281935/150763994-21fe6147-11d1-48ba-9e51-0b267f9944b9.png)
@@ -79,6 +79,15 @@ Design Fnction 1.4:
 |||USER FRIENDLY|DATUM|--------------------------------------|
 ||| MAINTENANCE |DATUM|--------------------------------------|
 |||CHILD SAFETY|DATUM|--------------------------------------- |
+
+
+
+## Selected Design
+![WhatsApp Image 2022-01-25 at 2 57 09 PM](https://user-images.githubusercontent.com/97281935/150966045-a836db54-9b2f-4974-a10f-ad7fd75305d9.jpeg)
+
+## Function Tree
+
+
 
 
 
