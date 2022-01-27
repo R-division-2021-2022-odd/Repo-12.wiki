@@ -1,6 +1,6 @@
 #  Function Tree
 
-![fnction tree](https://user-images.githubusercontent.com/97281935/150064365-ca3e3183-3f0c-4763-b755-782d58347d37.JPG)
+
 
 
 # Morphological Chart
