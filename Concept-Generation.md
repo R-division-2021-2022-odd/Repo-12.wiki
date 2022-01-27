@@ -1,4 +1,5 @@
 #  Function Tree
+![](https://i.postimg.cc/htX75hgw/150967000-b7b3db83-9f12-429c-9c3d-732a3cf19440.png)
 
 
 
@@ -85,10 +86,9 @@ Design Fnction 1.4:
 ## Selected Design
 ![WhatsApp Image 2022-01-25 at 2 57 09 PM](https://user-images.githubusercontent.com/97281935/150966045-a836db54-9b2f-4974-a10f-ad7fd75305d9.jpeg)
 
-## Function Tree
 
 
-![Screenshot (17)](https://user-images.githubusercontent.com/97281935/150967000-b7b3db83-9f12-429c-9c3d-732a3cf19440.png)
+
 
 
 
