@@ -1,4 +1,4 @@
-## 1.) MOTOR SIZING :- 
+## 1) MOTOR SIZING :- 
 
 ## REQUIRED FORMULAE :- 
 ### T = M x A x D /2
@@ -48,7 +48,7 @@ Torque in Kg-cm= 10.1971 x 0.0220725 = 0.22496 Kg-cm
 
 
 
-## 2). Adapter sizing
+## 2) Adapter sizing
 | Sl No. | Components | Quantity | Operating voltage | Current consumed |
 |--------|------------|----------|-------------------|------------------|
 |1| servo motor SG 90 |1| 5v|1x650=650mA|
