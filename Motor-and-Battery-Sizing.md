@@ -52,11 +52,12 @@ Torque in Kg-cm= 10.1971 x 0.0220725 = 0.22496 Kg-cm
 | Sl No. | Components | Quantity | Operating voltage | Current consumed |
 |--------|------------|----------|-------------------|------------------|
 |1| servo motor SG 90 |1| 5v|1x650=650mA|
-|2| DC geared motor |1| 12V |300mA| 
+|2|Stepper Motor |1| 12V |300mA| 
 |3| Arduino Mega2560 |1| 5-12V| 100mA |
 |4| IR Sensor |3| 5V | 3x40=120mA |
-|5| 2 channel relay |2| 5V | 2x80=160mA |
-|6| ir size sensor|1| 5V| 40mA|
+|5| 
+ |2| 5V | 2x80=160mA |
+|6|Size sensor|1| 5V| 40mA|
 
 | 12V | 5V |
 |-----|----|
